@@ -1,0 +1,316 @@
+id_cliente,edad,sede,plan,visitas_mes,meses_cliente,clases_grupales,renovo
+1006,39,Valle,Mensual,7,18,Sí,0
+1094,18,norte,Anual,13,34,No,1
+1161,23,Norte,Trimestral,10,16,Sí,1
+1038,56,Norte,Mensual,13,33,Sí,1
+1159,38,Valle,Anual,19,66, SI ,1
+1014,154,Norte,Trimestral,5,48,No,1
+1277,18,Valle,Trimestral,25,25,Sí,1
+1072,45,Sur,Mensual,8,21,No,1
+1203,22,Sur,Trimestral ,17,45,Sí,1
+1255,50,Norte,Trimestral,6,41,Si,1
+1065,48,Norte,Trimestral,21,32,Sí,1
+1010,32,,Anual,7,57,Sí,1
+1181,40,Norte,Mensual,8,5,Sí,1
+1145,34,Sur, Anual ,11,35,No,1
+1012,30,Valle,Anual,11,41,Sí,1
+1252,49,Norte,Trimestral,,9,Sí,1
+1122,23, sur,Mensual,16,15,Sí,1
+1083,40,Sur,Mensual,20,13,sí,1
+1271,28,Sur,Anual,6,72,No,1
+1148,58, sur,Trimestral,13,29,No,1
+1168,52,Sur,Trimestral,11,35,Sí,1
+1204,31,Norte,Mensual,22,34,Sí,1
+1294,56,Sur,Mensual,7,15, Sí ,1
+1283,42,Norte,Mensual,23,14,Sí,1
+1274,35,Norte,Mensual,13,,Sí,0
+1169,46,Sur,Mensual,24,33,Sí,1
+1263,18,Sur,Trimestral,18,44,Sí,1
+1030,35,Sur,Trimestral,,34,No,0
+1140,34,Norte,Trimestral,22,26,Sí,1
+1282,16,Norte,Anual,26,66,Sí,1
+1056,18,Sur,Mensual,4,12,No,0
+1165,28,Sur,Mensual,2,9,,0
+1268,25,Norte,Anual,21,59,Sí,1
+1067,71,Norte,Trimestral,12,4,No,0
+1265,58,Norte,trimestral,14,11,Sí,1
+1111,33,SUR,Mensual,10,10,Sí,1
+1261,,Norte,Trimestral,11,16,No,1
+1172,52,Sur,Mensual,21,22,Sí,1
+1047,16,Norte,Trimestral,11,27,No,1
+1155,51,Valle,Mensual,13,20,Sí,1
+1093,25,Norte,Mensual,2,5,No,0
+1017,32,Sur,MENSUAL,17,33,No,1
+1018,45,Norte,Mensual,25,18,Sí,1
+1003,38,Norte,MENSUAL,6,11,No,0
+1171,39,Sur,Trimestral,22,38,No,1
+1035,,Norte,Trimestral,15,12,No,1
+1050,38,Norte,Mensual,13,3, SI ,1
+1049,23,norte,Mensual,15,27,No,1
+1109,21,Norte,Mensual,23,1,Sí,1
+1046,33,Norte,Mensual,16,25,No,0
+1220,65,Norte,Mensual,10,23,Sí,0
+1184,25,Sur,Mensual,21,15,Sí,1
+1019,22,Norte,Trimestral,10,14,No,1
+1141,45,Norte,Trimestral,26,23, No ,1
+1085,47,Norte,Mensual,9,20,Sí,1
+1178,39,Norte,Trimestral,6,44,Sí,0
+1264,39,Norte,ANUAL,5,49,Sí,0
+1293,31,Norte,Trimestral,5,32,No,1
+1082,29,Norte,Trimestral,2,43,Sí,1
+1205,52,Sur,Trimestral,6,43,No,1
+1158,50,Norte,Trimestral,15,33,No,1
+1022,31,Norte,Trimestral,15,25,Sí,1
+1055,,Sur,Trimestral,21,32,No,1
+1220,65,Norte,Mensual,10,23,Sí,0
+1214,30,Norte,Mensual,,21,No,0
+1119,37,Norte,Mensual,25,7, No ,1
+1257,44,Valle,Trimestral,10,8, Sí ,1
+1269,36,Norte,Anual,13,26,No,1
+1128,19,Norte,Trimestral,24,43,Sí,1
+1074,16,Norte,Mensual,17,20,No,1
+1051,44,Norte,mensual,0,11,No,0
+1233,49,Sur,Trimestral,0,38,No,0
+1297,36,Norte, TRIMESTRAL,19,44,Sí,1
+1124,19,Norte,Mensual,11,33,No,0
+1290,57,Norte,Trimestral,7,48,No,0
+1133,38,Sur,Mensual,9,32,No,1
+1202,51,Sur,Mensual,19,1,No,1
+1191,44,Norte, Mensual ,3,1,Sí,0
+1249,24,Norte,Trimestral,11,46,No,0
+1079,62, NORTE,Mensual,13,25,Sí,1
+1253,22,Norte,Anual,6,70,No,1
+1180,49,Norte ,Anual,19,46,Sí,1
+1188,30,Sur,Trimestral,7,39,Sí,1
+1232,41,Norte,Trimestral,20,44,sí,1
+1248,72,Norte,Mensual,12,1,No,1
+1007,56,Norte,Mensual,16,13,Sí,1
+1270,24,Sur,Mensual,3,13,No,0
+1061,48,Norte,Anual,22,66,No,1
+1246,41,Sur,Mensual,23,1,No,1
+1279,29,Norte,Mensual,5,12,No,0
+1229,39,Norte,Mensual,22,27,Sí,1
+1212,22,Valle,Mensual,15,1,No,1
+1244,16,Sur,Trimestral,1,39,No,1
+1177,16,Norte,Anual,5,67,Sí,1
+1016,,Valle,Mensual,0,33,No,0
+1057,76,Norte,Trimestral,5,40,Sí,1
+1211,44,Sur,Trimestral,15,8,No,1
+1247,36,Norte,Mensual,0,1,No,0
+1128,19,Norte,Trimestral,24,43,Sí,1
+1026,43,Valle,Trimestral,4,18,No,1
+1131,37,Norte,Trimestral,19,26,Sí,1
+1292,28,Sur,Mensual,10,5,Sí,1
+1066,32,Valle,Mensual,21,34,Sí,0
+1201,23,Norte,Mensual,12,4,Sí,0
+1127,25,Norte,Trimestral,11,6,No,1
+1190,34,Valle,Mensual,3,33,Sí,1
+1048,23,Norte,Mensual,19,9,Sí,1
+1063,54,Valle,Mensual,9,5,Sí,0
+1287,47,Norte,Trimestral,,5,Sí,1
+1235,38,Norte,Anual,22,60,Sí,1
+1298,35,Norte,Mensual,16,30, SI ,1
+1242,22,Sur, Mensual ,3,32,No,0
+1116,41,Sur,Trimestral,20,47,Sí,1
+1234,24,Sur,Trimestral,22,47,Sí,1
+1039,16,Sur,Mensual,0,1,No,0
+1021,45,Norte,Mensual,12,18,sí,1
+1088,27,Sur,Trimestral,1,12,Sí,1
+1136,20,Sur,Mensual,9,15,No,0
+1138,41,Valle,Mensual,3,20,sí,0
+1098,,Valle,Trimestral,0,30,No,1
+1032,16,Sur,Trimestral,14,17,Sí,1
+1114,52,Sur,Trimestral,9,28,No,0
+1185,48,Norte,Mensual,6,,No,0
+1201,23,Norte,Mensual,12,4,Sí,0
+1182,41,Norte,Mensual,17,2,Sí,1
+1176,30,Norte,Anual,10,52,No,1
+1218,36,Valle,Trimestral,6,5,Sí,0
+1044,27,Sur,Mensual,23,6,Sí,1
+1240,28,Sur,Mensual,11,21,Sí,1
+1296,39,Norte ,Mensual,14,21,No,1
+1286,43,Valle,Anual,84,24,Sí,1
+1078,43,Sur,MENSUAL,11,27,Sí,1
+1223,,Norte,Trimestral,9,39,No,1
+1092,51,Valle,Mensual,12,26,No,0
+1221,24,Norte,Trimestral,14,10,Sí,1
+1099,29,Sur,Anual,11,44,Sí,1
+1102,41,Norte,,15,1,Sí,1
+1149,47,Valle,Mensual,4,4,No,0
+1103,23,Norte,Trimestral,23,32,sí,1
+1291,41,Sur,Trimestral,7,26, No ,0
+1089,47,Norte,Mensual,14,12,,1
+1023,39,,Anual,16,65,Sí,1
+1227,53,Norte,Mensual,4,13,No,0
+1041,46,Norte,Mensual,13,30,No,1
+1289,32,Norte,Mensual,24,2,Sí,1
+1278,47,Sur,Trimestral,20,13,Sí,1
+1036,21,Norte,Trimestral,18,17,No,1
+1011,36,Norte,Mensual,17,34,sí,0
+1175,42,Sur,Mensual,6,11,Sí,0
+1151,60,Norte,Anual,23,69,No,1
+1020,48,Sur,Mensual,5,12,No,1
+1101,73,Norte,mensual,11,4,No,0
+1179,51,Valle,Trimestral,24,4,Sí,1
+1153,33,Sur,Anual,9,40,No,1
+1189,43,Norte,MENSUAL,13,8,Sí,1
+1059,42,Sur,Trimestral,11,,No,1
+1029,54,Norte,Trimestral,12,36,Sí,1
+1040,65,Norte,Mensual,2,11,No,1
+1276,47,Sur,Mensual,0,8,No,0
+1258,16, NORTE,Anual,6,51,No,0
+1187,48,Valle,Mensual,6,17,No,0
+1166,28,Norte,Mensual,9,8,Sí,1
+1170,39,Sur,Trimestral,14,43, Sí ,0
+1266,35,Norte,Trimestral,-2,28,No,1
+1001,32,Sur,Trimestral,1,41,no,0
+1197,30,Norte,Mensual,4,35,Sí,0
+1207,25,Valle,Anual,25,42,Sí,1
+1144,16,Norte,Mensual,12,35,No,1
+1139,,Norte,Anual,19,26,Sí,1
+1216,261,Norte,Anual,24,69,Sí,1
+1251,43,Sur,Mensual,12,,No,1
+1025,42,Valle,Mensual,18,30,Sí,1
+1075,29,Norte,Mensual,11,30,No,1
+1231,35,Norte,Trimestral,11,6,Sí,1
+1004,43,Norte,Trimestral,20,42,Sí,1
+1183,30,Norte,Trimestral,13,15,Sí,0
+1107,46,Sur,MENSUAL,0,23,No,0
+1068,47,Norte,Anual,20,56,No,1
+1260,30,Norte,Trimestral,13,46,No,1
+1209,40,Norte,,13,24,Sí,1
+1241,,Norte,Mensual,5,5,No,1
+1156,33,Sur,Trimestral,10,,No,1
+1133,38,Sur,Mensual,9,32,No,1
+1295,45,Norte,Mensual,5,12,Sí,0
+1155,51,Valle,Mensual,13,20,Sí,1
+1080,27,Norte,Anual,10,45,No,1
+1281,28,Norte ,Trimestral,16,12,No,1
+1210,42,norte,Anual,7,23,No,1
+1245,16,Norte,Mensual,25,9,Sí,1
+1186,47,Norte,,12,16,No,0
+1238,39,Norte,Mensual,2,1,Sí,0
+1058,37,Norte,Mensual,8,3,No,1
+1027,40,Sur,Mensual,7,14,Sí,1
+1146,29,Norte,Trimestral,12,27,No,1
+1024,44,Norte,Trimestral,9,10,No,0
+1121,29,Norte,Mensual,8,33,No,0
+1115,18,Norte,Mensual,0,18,No,0
+1069,31,Valle,Mensual,7,9,,1
+1299,33,Norte,Anual,10,71,Si,0
+1073,43,Sur ,Mensual,17,13,No,1
+1132,31,Norte,mensual,12,16,Sí,1
+1275,39,Norte,Mensual,,14,No,0
+1067,71,Norte,Trimestral,12,4,No,0
+1033,25,Sur,Mensual,6,3,No,0
+1147,53,Norte,mensual,24,9,Sí,1
+1256,27,Sur,Mensual,22,30,No,1
+1236,35,Valle ,Trimestral,2,25,No,1
+1081,27,Norte,Mensual,18,14,No,0
+1053,44,Norte,Mensual,6,19,,1
+1199,28,Norte,Anual,22,26,No,1
+1071,16,Norte,Mensual,,34,Sí,1
+1163,64,Sur,Trimestral,11,8,No,0
+1224,40,Norte,Trimestral,8,32, No ,1
+1135,23,Norte,Mensual,21,27,Sí,1
+1015,32,Valle,,0,21,No,0
+1090,61,Norte,Mensual,5,13,No,1
+1123,52,Norte,Trimestral,15,3,Sí,1
+1096,,Norte,Mensual,15,15,Sí,0
+1077,35,Valle,Mensual,23,23,Sí,0
+1160,23,Norte,Anual,6,63,NO,1
+1288,47,Norte,Mensual,,8,No,0
+1208,57,Norte,MENSUAL,18,7,Sí,1
+1267,56,Sur,Trimestral,170,5,Sí,1
+1007,56,Norte,Mensual,16,13,Sí,1
+1120,51,Sur,Anual,20,52,No,1
+1045,34,Norte,Trimestral,11,21,No,1
+1020,48,Sur,Mensual,5,12,No,1
+1064,63,Norte,Anual,15,38,Sí,1
+1134,30,Norte,Trimestral,15,30,No,1
+1082,29,Norte,Trimestral,2,43,Sí,1
+1105,40,Valle,Mensual,5,7,No,0
+1152,36,Valle,Mensual,20,,Sí,1
+1237,58,Sur,Mensual,13,9,Sí,1
+1173,26,,Mensual,13,19,Sí,1
+1215,38,Norte,Trimestral,8,23,Sí,1
+1243,,Norte,Mensual,3,32,No,0
+1008,44,Norte,Mensual,21,2, No ,1
+1154,34,Sur,Mensual,24,,Sí,1
+1142,30,Sur ,Trimestral,21,20,Sí,1
+1060,44,Norte,Trimestral,23,36,Sí,1
+1126,65,Valle,Mensual,1,33,No,0
+1108,28,Sur,Mensual,19,14,Sí,1
+1194,23,,Anual,8,38,No,0
+1043,45,Norte,Mensual,8,17,No,1
+1095,32,Norte,Trimestral,6,46,Sí,0
+1239,28,,Mensual,4,16,No,0
+1167,19,Norte,Trimestral,,35,Sí,1
+1031,16,Norte,MENSUAL,14,32,No,1
+1091,31,Norte,Anual,16,72,No,1
+1219,-8,Norte,Mensual,6,35,No,0
+1200,72,Valle,Mensual,10,34,Sí,0
+1052,,Norte,Mensual,18,22,Sí,1
+1162,,Norte,Trimestral,22,14,Sí,1
+1143,35,Sur,Mensual,16,35,Sí,0
+1230,34,Valle,Mensual,17,1,Sí,1
+1280,64,Norte,Mensual,,14,Sí,1
+1284,16,Sur,Mensual,0,3,No,0
+1062,44,Norte,Anual,21,13,Sí,1
+1137,38,norte,Mensual,7,15,Sí,0
+1164,54,Sur,Trimestral,,28,No,1
+1100,54,Norte,Trimestral,8,22,Sí,0
+1285,29,Norte,Anual,24,69,No,1
+1113,40,Norte,Trimestral,6,19,Sí,1
+1250,16,Norte,Mensual,,7,Sí,0
+1112,30,Norte,Trimestral,18,39,Sí,1
+1195,27,Norte,Mensual,15,25,Sí,1
+1125,37,Sur,Mensual,0,31,,0
+1118,16,Sur,Trimestral,20,10, Sí ,1
+1005,45,Sur,Trimestral,14,26,Sí,1
+1086,38,Norte,Anual,6,52,No,0
+1228,0,Valle,Anual,12,60,No,1
+1013,19,Norte,Trimestral,14,3,Sí,1
+1054,69,Norte,Mensual,,22,No,0
+1042,24,Norte,Mensual,21,27,No,1
+1087,19, sur,Mensual,19,20,Sí,1
+1104,122,Norte,Trimestral,2,38,No,1
+1300,37,Norte,Mensual,1,11,No,1
+1037,44,Norte,Mensual,4,10,No,0
+1076,29,Norte,Trimestral,19,22,Sí,1
+1260,30,Norte,Trimestral,13,46,No,1
+1259,50,Norte,Mensual,10,18,Sí,1
+1193,55,Norte,Mensual,,18,No,1
+1273,29,Norte,Anual,,60,Sí,1
+1150,39,Norte,mensual,12,8,No,1
+1225,18,Norte,Mensual,21,32,No,1
+1222,42,Norte,Anual,20,20,Sí,1
+1157,32,Norte ,Mensual,10,34,No,1
+1172,52,Sur,Mensual,21,22,Sí,1
+1192,25,Sur,,12,13,No,1
+1226,61,Norte,Trimestral,23,25,Sí,1
+1009,26,Norte,Anual,23,29,Sí,1
+1028,31,Norte,Mensual,7,17, No ,0
+1295,45,Norte,Mensual,5,12,Sí,0
+1002,31,Norte,Mensual,4,16,No,1
+1202,51,Sur,Mensual,19,1,No,1
+1206,49,Norte,Anual,22,26,Sí,1
+1262,23,Sur,Trimestral,26,44,Sí,1
+1106,56,Sur,Trimestral,-7,24,Sí,1
+1213,58,Norte,Trimestral ,19,5,Sí,1
+1109,21,Norte,Mensual,23,1,Sí,1
+1217,33,Sur,Trimestral,2,23,,0
+1110,49,Norte,Mensual,15,6,No,1
+1097,24,Norte,Mensual,8,3,,0
+1174,38,Sur,Anual,12,25,Sí,1
+1196,44,Sur,Mensual,,22,No,1
+1272,24,Norte,Mensual,0,,No,0
+1130,16, VALLE ,Mensual,8,11,No,0
+1254,42,Norte,Mensual,20,16, SI ,1
+1084,44,Norte,,24,38,Sí,1
+1029,54,Norte,Trimestral,12,36,Sí,1
+1034,28,Norte,Mensual,59,7,No,1
+1198,39,Norte,Trimestral,1,30,No,0
+1070,16,Norte,Mensual,10,3,Sí,1
+1129,43,Norte,Mensual,5,20,Sí,1
+1117,31,Sur,ANUAL,0,27,No,0
